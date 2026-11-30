@@ -68,6 +68,11 @@ const ArticleVivienda = lazy(() =>
 const ArticleCuandoIrATerapia = lazy(() =>
   import('./ArticleCuandoIrATerapia').then((m) => ({ default: m.ArticleCuandoIrATerapia }))
 );
+const ArticleIncertidumbreAmenaza = lazy(() =>
+  import('./ArticleIncertidumbreAmenaza').then((m) => ({
+    default: m.ArticleIncertidumbreAmenaza,
+  }))
+);
 const TerapiaGirona = lazy(() =>
   import('./TerapiaGirona').then((m) => ({ default: m.TerapiaGirona }))
 );
@@ -155,6 +160,8 @@ export default function App() {
         return <ArticleVivienda />;
       case '/cuando-ir-a-terapia':
         return <ArticleCuandoIrATerapia />;
+      case '/incertidumbre-amenaza-ansiedad':
+        return <ArticleIncertidumbreAmenaza />;
       case '/terapia-girona':
         return <TerapiaGirona />;
       case '/terapia-online':
@@ -223,10 +230,27 @@ export default function App() {
             </div>
 
             <div className="max-w-3xl mx-auto space-y-6">
-              {/* ARTÍCULO 19: Cuándo ir a terapia (NUEVO DESTACADO) */}
+              {/* ARTÍCULO 20: Incertidumbre, ansiedad y sensación de amenaza (NUEVO DESTACADO) */}
+              <a
+                href="/incertidumbre-amenaza-ansiedad"
+                className="block bg-emerald-50 rounded-2xl p-8 border-l-4 border-emerald-600 shadow-sm hover:shadow-lg transition-all duration-300"
+              >
+                <p className="text-emerald-700 font-semibold mb-2 tracking-wide uppercase text-sm">
+                  Gestión Emocional
+                </p>
+                <h3 className="text-2xl font-bold text-gray-900 mb-3">
+                  Incertidumbre, ansiedad y sensación de amenaza: cómo regular el malestar ante lo que ocurre fuera
+                </h3>
+                <p className="text-gray-700 mb-4">
+                  Aprende a poner límites al ruido informativo, separar lo que depende de ti y regular la alerta física con herramientas de TCC y PNL.
+                </p>
+                <span className="text-emerald-700 font-medium hover:underline">Leer artículo completo →</span>
+              </a>
+
+              {/* ARTÍCULO 19: Cuándo ir a terapia */}
               <a
                 href="/cuando-ir-a-terapia"
-                className="block bg-emerald-50 rounded-2xl p-8 border-l-4 border-emerald-600 shadow-sm hover:shadow-lg transition-all duration-300"
+                className="block bg-emerald-50 rounded-2xl p-8 border-l-4 border-gray-300 shadow-sm hover:shadow-lg transition-all duration-300"
               >
                 <p className="text-emerald-700 font-semibold mb-2 tracking-wide uppercase text-sm">
                   Acompañamiento Emocional
